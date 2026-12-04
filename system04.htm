@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nudge 夥伴小鎮｜系統展示 4：家庭與隱私</title>
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html"><img src="images/icon.png" alt="">Nudge 夥伴小鎮</a>
+  <ul>
+    <li><a class="link" href="index.html">專題簡介</a></li>
+    <li><a class="link" href="team.htm">組員資料</a></li>
+    <li><a class="link" href="system01.htm">① 小鎮與小屋</a></li>
+    <li><a class="link" href="system02.htm">② 專注與委託</a></li>
+    <li><a class="link" href="system03.htm">③ 社交與團體</a></li>
+    <li><a class="link" href="system04.htm" aria-current="page">④ 家庭與隱私</a></li>
+  </ul>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">SYSTEM 04</span>
+    <h1>家庭庭院與資料隱私</h1>
+    <p>家長的角色是「鼓勵者」，不是「監控者」。孩子決定要分享什麼，健康資料的每一次授權都有版本與紀錄。</p>
+  </div>
+</header>
+
+<main class="section">
+  <div class="wrap">
+    <section class="showcase reveal">
+      <div class="shot"><div class="figure"><img src="images/app-courtyard.jpg" alt="家庭庭院：鼓勵信書桌、家庭目標花圃與週報郵筒" loading="lazy"></div></div>
+      <div>
+        <span class="badge">APP · WEB</span>
+        <h3>家庭庭院</h3>
+        <ul>
+          <li><b>鼓勵信</b>：家長寫給孩子的信放在書桌上；孩子讀過並回應後，雙方一起累積「家庭羈絆」。</li>
+          <li><b>家庭目標</b>：家長提出的目標種在花圃裡，孩子接受後才會變成自己的任務，也可以婉拒。</li>
+          <li><b>週報郵筒</b>：只寄出孩子同意分享的摘要，不包含詳細的健康數值。</li>
+          <li>家庭羈絆與個人角色進化分開計算，反覆寄信也不會灌分。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="showcase reverse reveal">
+      <div class="shot"><div class="phone"><img src="images/app-courtyard-walk.gif" alt="App 家庭庭院：孩子角色走向花圃查看家庭目標" loading="lazy"></div></div>
+      <div>
+        <span class="badge">APP</span>
+        <h3>由孩子決定的同意範圍</h3>
+        <ol>
+          <li>家長送出連結邀請，孩子接受後才建立家庭連結，任一方都可以解除。</li>
+          <li>新的連結預設<b>不分享任何資料</b>，孩子要逐項開啟，例如專注時數、任務完成率。</li>
+          <li>同意可以隨時撤回，撤回後家長端立即看不到。</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="parchment-band reveal" style="border-radius:22px;padding:28px">
+      <div class="section-title"><span class="num">◆</span><h2>隱私與安全設計</h2></div>
+      <div class="grid three">
+        <article class="card"><h3>雲端發放獎勵</h3><p>金幣、經驗值與關係成果只由 Cloud Functions 計算，App 與 Web 無法直接寫入，離線重送也不會重複入帳。</p></article>
+        <article class="card"><h3>健康資料同意</h3><p>健康資料授權有版本與稽核紀錄，使用者可以申請匯出或刪除自己的資料。</p></article>
+        <article class="card"><h3>三層一致的權限</h3><p>家長／孩子、管理者／成員的限制同時存在於介面、雲端函式與 Firestore 安全規則，並以自動化測試驗證。</p></article>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="pager">
+  <a class="btn ghost" href="system03.htm">← 社交與團體</a>
+  <a class="btn" href="index.html">回專題簡介</a>
+</div>
+<footer>Nudge 夥伴小鎮 · 系統展示 4 / 4</footer>
+<script src="site.js"></script>
+</body>
+</html>
